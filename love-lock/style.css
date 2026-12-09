@@ -342,6 +342,24 @@ h2 {
   font-weight: 600;
 }
 
+.countries details {
+  border-top: 1px solid var(--line);
+}
+
+.countries details:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.countries summary {
+  padding: 12px 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.countries .chips {
+  margin-bottom: 14px;
+}
+
 h3.chips-title {
   margin: 22px 0 10px;
   color: var(--muted);
